@@ -5,7 +5,7 @@
 
 [workspace]
 name = "pytorch_scatter-feedstock"
-version = "2026.12.2"  # conda-smithy version used to generate this file
+version = "2026.12.22"  # conda-smithy version used to generate this file
 description = "Pixi configuration for conda-forge/pytorch_scatter-feedstock"
 authors = ["@conda-forge/pytorch_scatter"]
 channels = ["conda-forge"]
@@ -308,6 +308,24 @@ description = "Debug pytorch_scatter-feedstock with variant linux_aarch64_c_comp
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15python3.15.____cp315"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15python3.15.____cp315.yaml"
 description = "List contents of pytorch_scatter-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15python3.15.____cp315"
+[feature.build.tasks."build-linux_riscv64_python3.14.____cp314"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_riscv64_python3.14.____cp314.yaml --target-platform linux-riscv64"
+description = "Build pytorch_scatter-feedstock with variant linux_riscv64_python3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_riscv64_python3.14.____cp314"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_riscv64_python3.14.____cp314.yaml --target-platform linux-riscv64"
+description = "Debug pytorch_scatter-feedstock with variant linux_riscv64_python3.14.____cp314 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_riscv64_python3.14.____cp314"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_riscv64_python3.14.____cp314.yaml"
+description = "List contents of pytorch_scatter-feedstock packages built for variant linux_riscv64_python3.14.____cp314"
+[feature.build.tasks."build-linux_riscv64_python3.15.____cp315"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_riscv64_python3.15.____cp315.yaml --target-platform linux-riscv64"
+description = "Build pytorch_scatter-feedstock with variant linux_riscv64_python3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_riscv64_python3.15.____cp315"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_riscv64_python3.15.____cp315.yaml --target-platform linux-riscv64"
+description = "Debug pytorch_scatter-feedstock with variant linux_riscv64_python3.15.____cp315 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_riscv64_python3.15.____cp315"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_riscv64_python3.15.____cp315.yaml"
+description = "List contents of pytorch_scatter-feedstock packages built for variant linux_riscv64_python3.15.____cp315"
 [feature.build.tasks."build-osx_64_python3.11.____cpython"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_python3.11.____cpython.yaml --target-platform osx-64"
 description = "Build pytorch_scatter-feedstock with variant osx_64_python3.11.____cpython directly (without setup scripts)"
